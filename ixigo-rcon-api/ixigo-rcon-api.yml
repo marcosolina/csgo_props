@@ -1,2 +1,12 @@
 server:
   port: 8083
+
+# The game server rcon-api sends every command to (iteration 11 of csgo_util, IX-083): the CS2 server in Docker on
+# the mini PC, by its LAN address (its RCON port is never forwarded on the router). The password comes from the
+# environment only (IXIGO_RCON_PASSW in ~/ixigo/.env, the CS2 container's RCON password), never from here.
+ixigo:
+  rcon-api:
+    game-server:
+      host: ${IXIGO_RCON_HOST:192.168.1.24}
+      port: ${IXIGO_RCON_PORT:27015}
+      password: ${IXIGO_RCON_PASSW:}

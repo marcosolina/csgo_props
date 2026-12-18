@@ -2,5 +2,4 @@ ixigo:
   ixigo-server:
     port: 27015
     host-name: ixigo.selfip.net
-    rcon-password: ${IXIGO_CSGO_PASSW:localtest}
       
