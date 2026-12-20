@@ -1,2 +1,9 @@
 server:
   port: 8085
+
+# The password the bot gives rcon-api with every command (csgo_util iteration 11): rcon-api runs only the commands
+# of callers who know the RCON password. From the environment only (IXIGO_RCON_PASSW in ~/ixigo/.env).
+ixigo:
+  discord-bot:
+    rcon-api:
+      password: ${IXIGO_RCON_PASSW:}

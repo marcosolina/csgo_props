@@ -81,6 +81,7 @@ ixigo:
     server-helper:
       gateway-path: "ixigo-server-helper"
       base-url: "${ixigo.end-points.gateway.base-url}/${ixigo.end-points.server-helper.gateway-path}/ixigohelper"
+      # gone from server-helper and read by no bot since csgo_util iteration 11; kept one release for a rollback
       post-cs2input: "${ixigo.end-points.server-helper.base-url}/cs2input"
     notification:
       gateway-path: "ixigo-notification"

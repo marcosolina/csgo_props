@@ -10,3 +10,6 @@ ixigo:
       host: ${IXIGO_RCON_HOST:192.168.1.24}
       port: ${IXIGO_RCON_PORT:27015}
       password: ${IXIGO_RCON_PASSW:}
+      # Every caller must give the RCON password with each command (csgo_util iteration 11, 2026-12-20); a command
+      # password set here would replace it for the callers (the local stack's evaluator uses one), not for the server
+      command-password: ${IXIGO_RCON_COMMAND_PASSW:}
